@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover the best AI productivity tools for 2026 to boost your efficiency. Reviews and recommendations.">
+    <title>AI Productivity Hub - Top AI Tools for 2026</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; padding: 0; background: #f8f9fa; color: #333; line-height: 1.6; }
+        header { background: linear-gradient(135deg, #007BFF, #00c6ff); color: white; text-align: center; padding: 80px 20px; }
+        header h1 { font-size: 3em; margin: 0; }
+        header p { font-size: 1.4em; max-width: 800px; margin: 20px auto; }
+        .container { max-width: 1200px; margin: 40px auto; padding: 20px; }
+        .tools-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .tool-card { background: white; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.1); padding: 30px; text-align: center; transition: transform 0.3s; }
+        .tool-card:hover { transform: translateY(-10px); }
+        .tool-card h2 { color: #007BFF; }
+        .aff-button { display: inline-block; background: #007BFF; color: white; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: bold; margin-top: 15px; }
+        .aff-button:hover { background: #0056b3; }
+        .newsletter-section { background: white; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.1); padding: 40px; text-align: center; margin: 60px 0; }
+        .newsletter-section h2 { color: #007BFF; font-size: 2.2em; }
+        .newsletter-section p { font-size: 1.2em; max-width: 800px; margin: 20px auto; }
+        .newsletter-form { max-width: 500px; margin: 30px auto; }
+        .newsletter-form input[type="email"] { width: 70%; padding: 15px; border: 1px solid #ccc; border-radius: 8px 0 0 8px; font-size: 1em; }
+        .newsletter-form button { padding: 15px 30px; background: #007BFF; color: white; border: none; border-radius: 0 8px 8px 0; font-weight: bold; cursor: pointer; }
+        .newsletter-form button:hover { background: #0056b3; }
+        .disclosure { font-size: 0.9em; color: #666; text-align: center; margin: 20px; }
+        footer { text-align: center; padding: 40px; background: #333; color: white; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>AI Productivity Hub</h1>
+        <p>Unlock 10x efficiency in 2026 with the best AI tools for work, writing, meetings, and more. Honest reviews & recommendations.</p>
+    </header>
+
+    <div class="container">
+        <p class="disclosure">Disclosure: We earn commissions from qualifying purchases through affiliate links (#ad). This helps keep the site free!</p>
+
+        <div class="tools-grid">
+            <div class="tool-card">
+                <h2>Notion AI</h2>
+                <p>All-in-one workspace with AI for notes, tasks, databases, and brainstorming. Perfect for organizing your life and team.</p>
+                <p><strong>Commission potential: Up to 50% recurring</strong></p>
+                <a href="https://YOUR-NOTION-AFFILIATE-LINK-HERE" class="aff-button" target="_blank">Try Notion AI Free</a>
+            </div>
+
+            <div class="tool-card">
+                <h2>Jasper AI</h2>
+                <p>Top AI writing assistant for blogs, emails, ads, and content. Generates high-quality copy fast.</p>
+                <p><strong>Commission: 30% recurring</strong></p>
+                <a href="https://YOUR-JASPER-AFFILIATE-LINK-HERE" class="aff-button" target="_blank">Start with Jasper</a>
+            </div>
+
+            <div class="tool-card">
+                <h2>Otter.ai</h2>
+                <p>AI transcription and meeting notes. Auto-joins calls, summarizes, and highlights action items.</p>
+                <p><strong>Commission: 30% recurring</strong></p>
+                <a href="https://YOUR-OTTER-AFFILIATE-LINK-HERE" class="aff-button" target="_blank">Get Otter.ai</a>
+            </div>
+
+            <div class="tool-card">
+                <h2>ClickUp Brain</h2>
+                <p>AI-powered project management: Automates tasks, summaries, and connects everything.</p>
+                <p><strong>Commission: 20-30% recurring</strong></p>
+                <a href="https://YOUR-CLICKUP-AFFILIATE-LINK-HERE" class="aff-button" target="_blank">Try ClickUp Free</a>
+            </div>
+
+            <div class="tool-card">
+                <h2>Fireflies.ai</h2>
+                <p>Meeting assistant: Transcribes, searches conversations, and integrates with calendars.</p>
+                <p><strong>Commission: 25-30% recurring</strong></p>
+                <a href="https://YOUR-FIREFLIES-AFFILIATE-LINK-HERE" class="aff-button" target="_blank">Join Fireflies</a>
+            </div>
+
+            <div class="tool-card">
+                <h2>Copy.ai</h2>
+                <p>Fast AI copywriter for marketing, social, and sales content.</p>
+                <p><strong>Commission: 45% first year</strong></p>
+                <a href="https://YOUR-COPYAI-AFFILIATE-LINK-HERE" class="aff-button" target="_blank">Explore Copy.ai</a>
+            </div>
+        </div>
+
+        <!-- Newsletter Signup Section -->
+        <div class="newsletter-section">
+            <h2>Get Weekly AI Tool Tips & Exclusive Deals</h2>
+            <p>Join thousands getting curated AI productivity insights, hidden gems, and special affiliate offers delivered straight to your inbox. No spam — ever.</p>
+            <div class="newsletter-form">
+                <!-- Placeholder form - replace with real embed later -->
+                <form action="#" method="post">
+                    <input type="email" name="email" placeholder="Enter your email" required>
+                    <button type="submit">Subscribe Now</button>
+                </form>
+                <p style="font-size:0.8em; margin-top:15px; color:#666;">We respect your privacy. Unsubscribe anytime.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 AI Productivity Hub | Affiliate Disclosure: Links may earn us commissions.</p>
+    </footer>
+</body>
+</html>
+
